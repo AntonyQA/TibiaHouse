@@ -1,0 +1,281 @@
+[
+  {
+    "world": "Descubra",
+    "itemSlug": "boots-of-haste",
+    "date": "2026-06-13",
+    "buyAvg": 31000,
+    "sellAvg": 37000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.7
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "boots-of-haste",
+    "date": "2026-06-17",
+    "buyAvg": 32000,
+    "sellAvg": 38000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.7
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "crown-armor",
+    "date": "2026-06-13",
+    "buyAvg": 10500,
+    "sellAvg": 13500,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "crown-armor",
+    "date": "2026-06-17",
+    "buyAvg": 11000,
+    "sellAvg": 14000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "demonic-essence",
+    "date": "2026-06-13",
+    "buyAvg": 1400,
+    "sellAvg": 1750,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "demonic-essence",
+    "date": "2026-06-17",
+    "buyAvg": 1500,
+    "sellAvg": 1800,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "gold-ring",
+    "date": "2026-06-13",
+    "buyAvg": 11500,
+    "sellAvg": 15500,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "gold-ring",
+    "date": "2026-06-17",
+    "buyAvg": 12000,
+    "sellAvg": 16000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "golden-legs",
+    "date": "2026-06-13",
+    "buyAvg": 34000,
+    "sellAvg": 41000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "golden-legs",
+    "date": "2026-06-17",
+    "buyAvg": 35000,
+    "sellAvg": 42000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "magma-coat",
+    "date": "2026-06-13",
+    "buyAvg": 8500,
+    "sellAvg": 11500,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.55
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "magma-coat",
+    "date": "2026-06-17",
+    "buyAvg": 9000,
+    "sellAvg": 12000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.55
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "mastermind-shield",
+    "date": "2026-06-13",
+    "buyAvg": 46000,
+    "sellAvg": 56000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "mastermind-shield",
+    "date": "2026-06-17",
+    "buyAvg": 48000,
+    "sellAvg": 58000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "medusa-shield",
+    "date": "2026-06-13",
+    "buyAvg": 9000,
+    "sellAvg": 11500,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "medusa-shield",
+    "date": "2026-06-17",
+    "buyAvg": 9500,
+    "sellAvg": 12000,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "might-ring",
+    "date": "2026-06-13",
+    "buyAvg": 550,
+    "sellAvg": 850,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.55
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "might-ring",
+    "date": "2026-06-17",
+    "buyAvg": 600,
+    "sellAvg": 900,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.55
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "onyx-flail",
+    "date": "2026-06-17",
+    "buyAvg": 120000,
+    "sellAvg": 150000,
+    "source": "CSV exemplo",
+    "confidence": 0.5
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "red-gem",
+    "date": "2026-06-13",
+    "buyAvg": 1250,
+    "sellAvg": 1550,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "red-gem",
+    "date": "2026-06-17",
+    "buyAvg": 1300,
+    "sellAvg": 1600,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "red-pearl",
+    "date": "2026-06-13",
+    "buyAvg": 215,
+    "sellAvg": 275,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "red-pearl",
+    "date": "2026-06-17",
+    "buyAvg": 220,
+    "sellAvg": 280,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "small-diamond",
+    "date": "2026-06-13",
+    "buyAvg": 400,
+    "sellAvg": 500,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "small-diamond",
+    "date": "2026-06-17",
+    "buyAvg": 420,
+    "sellAvg": 520,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "small-emerald",
+    "date": "2026-06-13",
+    "buyAvg": 330,
+    "sellAvg": 410,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "small-emerald",
+    "date": "2026-06-17",
+    "buyAvg": 320,
+    "sellAvg": 400,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.65
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "talon",
+    "date": "2026-06-17",
+    "buyAvg": 38000,
+    "sellAvg": 46000,
+    "source": "CSV exemplo",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "titan-axe",
+    "date": "2026-06-17",
+    "buyAvg": 5000,
+    "sellAvg": 7000,
+    "source": "CSV exemplo",
+    "confidence": 0.55
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "white-pearl",
+    "date": "2026-06-13",
+    "buyAvg": 210,
+    "sellAvg": 270,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  },
+  {
+    "world": "Descubra",
+    "itemSlug": "white-pearl",
+    "date": "2026-06-17",
+    "buyAvg": 225,
+    "sellAvg": 285,
+    "source": "Manual (Market in-game)",
+    "confidence": 0.6
+  }
+]

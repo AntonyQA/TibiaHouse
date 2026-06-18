@@ -1,0 +1,5 @@
+# world,itemSlug,date,buyAvg,sellAvg,source,confidence
+world,itemSlug,date,buyAvg,sellAvg,source,confidence
+Descubra,talon,2026-06-17,38000,46000,CSV exemplo,0.6
+Descubra,onyx-flail,2026-06-17,120000,150000,CSV exemplo,0.5
+Descubra,titan-axe,2026-06-17,5000,7000,CSV exemplo,0.55
